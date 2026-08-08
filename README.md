@@ -71,7 +71,3 @@ Ao sair, um resumo imprime total de ondas, sets e intervalo médio entre sets. `
 ## Stack
 
 Python · OpenCV (fluxo óptico, segmentação HSV, GUI) · NumPy
-
----
-
-*Construído como protótipo de fim de semana explorando prototipagem rápida de visão computacional — da ideia ao pipeline funcionando em um fim de semana, com o [Claude Code](https://claude.com/claude-code) como pair programmer.*
