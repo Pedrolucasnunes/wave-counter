@@ -63,10 +63,10 @@ Ao sair, um resumo imprime total de ondas, sets e intervalo médio entre sets. `
 
 ## Roadmap
 
-- **Set gap adaptativo** — aprender o ritmo da sessão pela distribuição dos intervalos, em vez de um threshold fixo de 45s
-- **Estabilização assistida por IMU** — no mobile, fundir dados do giroscópio com o fluxo óptico
-- **Janela de remada** — prever a próxima calmaria pela periodicidade dos sets e alertar o usuário
-- **Replay de sessão** — detectar surfistas nas ondas pra contagem automática de ondas por surfista e extração de clipes
+- **Set gap adaptativo** - aprender o ritmo da sessão pela distribuição dos intervalos, em vez de um threshold fixo de 45s
+- **Estabilização assistida por IMU** - no mobile, fundir dados do giroscópio com o fluxo óptico
+- **Janela de remada** - prever a próxima calmaria pela periodicidade dos sets e alertar o usuário
+- **Replay de sessão** - detectar surfistas nas ondas pra contagem automática de ondas por surfista e extração de clipes
 
 ## Stack
 
